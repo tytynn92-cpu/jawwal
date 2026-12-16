@@ -12,8 +12,8 @@ jobs:
           distribution: 'microsoft'
       - uses: gradle/actions/setup-gradle@v5
         with:
-          gradle-version: '9.8.2'
-      - run: gradle build
+          gradle-version: '9.9.2'
+      - run: gradle build -Ploom_version=1.19.4
         working-directory: project
       - uses: actions/upload-artifact@v7
         with:
